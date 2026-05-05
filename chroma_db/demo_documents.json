@@ -1,0 +1,71 @@
+[
+  {
+    "id": "product-2",
+    "kind": "product",
+    "title": "CityWalk Coat",
+    "text": "Product: CityWalk Coat. Category: Outerwear. Price: $129.99. Stock: 7. Description: A mid-length insulated coat for cool weather with a removable hood.",
+    "metadata": {
+      "product_id": 2,
+      "name": "CityWalk Coat",
+      "category": "Outerwear",
+      "price": "129.99",
+      "stock": 7
+    }
+  },
+  {
+    "id": "product-1",
+    "kind": "product",
+    "title": "StormGuard Jacket",
+    "text": "Product: StormGuard Jacket. Category: Outerwear. Price: $89.99. Stock: 14. Description: A lightweight waterproof jacket designed for rainy commutes and weekend hikes.",
+    "metadata": {
+      "product_id": 1,
+      "name": "StormGuard Jacket",
+      "category": "Outerwear",
+      "price": "89.99",
+      "stock": 14
+    }
+  },
+  {
+    "id": "product-3",
+    "kind": "product",
+    "title": "TrailRunner Backpack",
+    "text": "Product: TrailRunner Backpack. Category: Accessories. Price: $64.50. Stock: 22. Description: A compact everyday backpack with a padded laptop sleeve and water-resistant shell.",
+    "metadata": {
+      "product_id": 3,
+      "name": "TrailRunner Backpack",
+      "category": "Accessories",
+      "price": "64.50",
+      "stock": 22
+    }
+  },
+  {
+    "id": "faq-3",
+    "kind": "faq",
+    "title": "Do you offer exchanges?",
+    "text": "FAQ: Do you offer exchanges?\nAnswer: Yes. Exchanges are supported for eligible items within the same 30-day window, subject to stock availability.",
+    "metadata": {
+      "faq_id": 3,
+      "category": "returns"
+    }
+  },
+  {
+    "id": "faq-2",
+    "kind": "faq",
+    "title": "How long does shipping take?",
+    "text": "FAQ: How long does shipping take?\nAnswer: Standard shipping usually arrives in 3 to 5 business days, while express shipping arrives in 1 to 2 business days.",
+    "metadata": {
+      "faq_id": 2,
+      "category": "shipping"
+    }
+  },
+  {
+    "id": "faq-1",
+    "kind": "faq",
+    "title": "What is your return policy for online orders?",
+    "text": "FAQ: What is your return policy for online orders?\nAnswer: Online purchases can be returned within 30 days of delivery if the item is unused and includes the original tags.",
+    "metadata": {
+      "faq_id": 1,
+      "category": "returns"
+    }
+  }
+]
